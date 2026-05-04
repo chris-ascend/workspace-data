@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/types.ts","./src/vite-env.d.ts","./src/api/client.ts","./src/api/governance.ts","./src/components/severitybadge.tsx","./src/components/statcard.tsx","./src/components/statusbadge.tsx","./src/pages/checkspage.tsx","./src/pages/incidentspage.tsx","./src/pages/overviewpage.tsx"],"version":"5.9.3"}
